@@ -1,6 +1,4 @@
-# 2025-09-30 Contributor Call
-
-![](https://www.linuxfoundation.org/favicon.ico)
+# 2025 10 28 Contributor Call
 
 -  **Housekeeping**
   - Antitrust notice - [https://www.linuxfoundation.org/antitrust-policy/](https://www.linuxfoundation.org/antitrust-policy/)
