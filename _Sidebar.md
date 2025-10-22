@@ -1,4 +1,4 @@
-[Home](/)
+[Home](Home)
 
 [Contributor Call Agendas](Contributor-Call-Agendas)
   - [2025 agendas](2025-Agendas)
