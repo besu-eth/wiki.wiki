@@ -9,3 +9,4 @@
     - [2025-09-02 Contributor Call](2025-09-02-contributor-call)
     - [2025-09-30 Contributor Call](2025-09-30-contributor-call)
     - [2025-10-28 Contributor Call](2025-10-28-contributor-call)
+  - [2024 agendas](2024-Agendas)
