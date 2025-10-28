@@ -8,7 +8,7 @@
     - [2025-08-05 Contributor Call](2025-08-05-contributor-call)
     - [2025-09-02 Contributor Call](2025-09-02-contributor-call)
     - [2025-09-30 Contributor Call](2025-09-30-contributor-call)
-    - [2025-10-28 Contributor Call](2025-10-28-contributor-call)
+    - [2025-10-28 Contributor Call](2025-10-28-contributor-call‐cancelled)
   - [2024 agendas](2024-Agendas)
     - [2024 01 02 Contributor Call](2024-01-02-contributor-call-apac-friendly-time-cancelled)
     - [2024 01 23 Contributor Call](2024-01-23-contributor-call-amea-friendly-time)
