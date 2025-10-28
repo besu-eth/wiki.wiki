@@ -1,4 +1,4 @@
-# 2025 10 28 Contributor Call
+# 2025 10 28 Contributor Call ‐ cancelled
 
 -  **Housekeeping**
   - Antitrust notice - [https://www.linuxfoundation.org/antitrust-policy/](https://www.linuxfoundation.org/antitrust-policy/)
