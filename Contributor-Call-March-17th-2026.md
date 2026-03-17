@@ -1,5 +1,3 @@
-# 2026 03 17 Contributor Call
-
 -  **Housekeeping**
   - Antitrust notice - [https://www.linuxfoundation.org/antitrust-policy/](https://www.linuxfoundation.org/antitrust-policy/)
   - This meeting is being recorded, transcribed, and machine summarized
