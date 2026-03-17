@@ -1,4 +1,4 @@
-# 2026 03 17 Contributor Call ‐ cancelled
+# 2026 03 17 Contributor Call
 
 -  **Housekeeping**
   - Antitrust notice - [https://www.linuxfoundation.org/antitrust-policy/](https://www.linuxfoundation.org/antitrust-policy/)
